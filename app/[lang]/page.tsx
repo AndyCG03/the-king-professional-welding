@@ -177,7 +177,7 @@ export default async function Home({params}: {params: Promise<{lang: string}>}) 
           <div className="social-links">
             <a href={site.social.facebook} target="_blank" rel="noopener noreferrer"><span className="social-badge" aria-hidden="true">f</span><span>Facebook<small>{site.name}</small></span><span className="social-arrow" aria-hidden="true">↗</span></a>
             <a href={site.social.instagram} target="_blank" rel="noopener noreferrer"><span className="social-badge" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg></span><span>Instagram<small>@kingweldingkaty</small></span><span className="social-arrow" aria-hidden="true">↗</span></a>
-            <a href={site.social.tiktok} target="_blank" rel="noopener noreferrer"><span className="social-badge" aria-hidden="true">♪</span><span>TikTok<small>@kingweldingkaty</small></span><span className="social-arrow" aria-hidden="true">↗</span></a>
+            <a href={site.social.tiktok} target="_blank" rel="noopener noreferrer"><span className="social-badge" aria-hidden="true">♪</span><span>TikTok<small>@kingprofessionalwelding</small></span><span className="social-arrow" aria-hidden="true">↗</span></a>
           </div>
         </section>
       </main>

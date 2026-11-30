@@ -27,7 +27,7 @@ export const site = {
   social: {
     facebook: 'https://www.facebook.com/profile.php?id=61596812430047',
     instagram: 'https://www.instagram.com/kingweldingkaty/',
-    tiktok: 'https://www.tiktok.com/@kingweldingkaty',
+    tiktok: 'https://www.tiktok.com/@kingprofessionalwelding',
   },
 } as const;
 
