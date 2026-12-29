@@ -1,7 +1,16 @@
-# The King of Professional Welding — website v2 (Next.js)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/site-the-king-professional-welding.jpg" alt="The King of Professional Welding" width="100%">
+</p>
+
+<h1 align="center">The King of Professional Welding</h1>
+
+<p align="center">Bilingual website for a welding and trailer repair shop in Katy, Texas</p>
+
+<p align="center">
+  <a href="https://www.kingprofessionalwelding.com"><b>Website</b></a>
+</p>
 
 Bilingual site: English at `/`, Spanish at `/es`. Domain: **https://kingprofessionalwelding.com**.
-Replaces the static `dist/` version (kept untouched in `../dist` and in the `github-public` repo).
 
 ## Commands
 
@@ -56,3 +65,10 @@ Without configuration, the Reviews section shows buttons to the Google Business 
 
 Also: in Google Business Profile, set the website to `https://kingprofessionalwelding.com` and keep
 name, phone and address identical to `lib/site.ts`.
+
+---
+
+<p align="center">
+  <sub>Built by <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
